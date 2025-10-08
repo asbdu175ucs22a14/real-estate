@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  overflow-x: hidden;
+}
+.sidebar {
+  line-height: 5;
+  padding-left: 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 80px;
+  height: 100%;
+  background: #131a2d;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+a {
+  text-decoration: none;
+  color: aliceblue;
+}
+img {
+  border-radius: 10%;
+}
+h4 {
+  color: aliceblue;
+  position: relative;
+  bottom: 20px;
+}
+.one {
+  background-color: gray;
+  padding: 10px;
+  text-align: center;
+
+  border-radius: 10px;
+  display: flex;
+  display: inline-block;
+  color: black;
+  position: relative;
+  left: 200px;
+  gap: 30px;
+}
+.one img {
+  width: 400px;
+  height: 260px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  display: flex;
+  display: inline-block;
+}
+.grid {
+  display: flex;
+  display: inline;
+}
+.s {
+  position: relative;
+  left: 200px;
+  margin-top: 40px;
+}
+.in {
+  display: flex;
+  background: wheat;
+  border-radius: 15px;
+  padding: 40px;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+.co {
+  display: flex;
+  background: wheat;
+  border-radius: 15px;
+  padding: 40px;
+  margin-bottom: 20px;
+  display: inline-block;
+  position: relative;
+  left: 400px;
+}
+.me {
+  display: flex;
+  background: wheat;
+  border-radius: 15px;
+  padding: 40px;
+  margin-bottom: 20px;
+  display: inline-block;
+  position: relative;
+  left: 800px;
+}
+.v {
+  padding: 40px;
+}
+footer {
+  padding: 40px;
+  background-color: black;
+  text-align: center;
+  color: aliceblue;
+  font-size: large;
+  margin-bottom: 0;
+  margin-left: 90px;
+  margin-top: 40px;
+}
